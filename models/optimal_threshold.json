@@ -1,0 +1,6 @@
+{
+  "optimal_threshold": 0.13999999999999999,
+  "model": "catboost",
+  "fn_cost": 10.0,
+  "fp_cost": 1.0
+}
